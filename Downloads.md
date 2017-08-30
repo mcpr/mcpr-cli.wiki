@@ -97,4 +97,4 @@ X26raUW5KbGGNYxJb83Cd7ytPpkIIgbR/fmaUQCo0wyyhufkmyUgx0UK3HU1Yxzu
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 ### macOS
-PKG Installers for macOS are signed with a valid Apple Developer Signature. 
+PKG Installers for macOS are signed with a valid Apple Developer Account Signature. 
