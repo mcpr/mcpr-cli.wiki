@@ -60,7 +60,7 @@ fi7SQHFCCvJgUcnyleMJYF+0CXakgsyplDTW27qEmDnF7NL5co2wmRul+Kwowpqd
 TeKrvy8WepXB7aDQPmp0Ot1oJsNe2Ts+2hFBZWXrdre7tM2mgA==
 -----END CERTIFICATE-----
 ```
-### APT Repo
+### Linux
 The APT repository and RPM files are signed with the following GPG Public key:
 ##### pubkey.cer
 ```
@@ -96,3 +96,5 @@ X26raUW5KbGGNYxJb83Cd7ytPpkIIgbR/fmaUQCo0wyyhufkmyUgx0UK3HU1Yxzu
 =sGx9
 -----END PGP PUBLIC KEY BLOCK-----
 ```
+### macOS
+PKG Installers for macOS are signed with a valid Apple Developer Signature. 
