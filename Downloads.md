@@ -62,7 +62,7 @@ TeKrvy8WepXB7aDQPmp0Ot1oJsNe2Ts+2hFBZWXrdre7tM2mgA==
 ```
 ### Linux
 The APT repository and RPM files are signed with the following GPG Public key:
-##### pubkey.cer
+##### pubkey.gpg
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Version: GnuPG v1
