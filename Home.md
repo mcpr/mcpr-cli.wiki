@@ -1,5 +1,5 @@
 # MCPR-CLI
-Welcome to the `MCPR-CLI` wiki! MCPR-CLI is the official [MCPR](https://mcpr.github.io) command line interface. It allows you to easily setup a Minecraft server and install plugins with just a few commands. 
+Welcome to the `MCPR-CLI` wiki! MCPR-CLI is the official [MCPR](https://mcpr.io) command line interface. It allows you to easily setup a Minecraft server and install plugins with just a few commands. 
 
 ## Getting Starting
 
